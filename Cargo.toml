@@ -1,0 +1,15 @@
+[package]
+name = "lexer_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+regex = "1"   # needed only for Version A
+
+[[bin]]
+name = "lexer_regex"
+path = "src/lexer_regex.rs"
+
+[[bin]]
+name = "lexer_manual"
+path = "src/lexer_manual.rs"
