@@ -1,0 +1,7 @@
+fn int add(int x, int y) {
+     int z = x;
+     return z;
+     
+    }
+     
+int b= add(5,7,10);
